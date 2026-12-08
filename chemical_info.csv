@@ -1,0 +1,88 @@
+﻿compound,class,odor_type,odor_threshold
+E_2_Hexen_1_ol,Alcohols,green,400
+E_2_Hexenal,Aldehydes,green,17
+E_2_Pentenal,Aldehydes,green,1500
+Z_2_hexenyl_acetate,Esters,green,10
+Z_Linalool_oxide,Oxygenated terpenes,floral,320
+1_Hexanol,Alcohols,herbal,2500
+2_Butanone,Ketones,ethereal,70
+2_ethyl_furan,Furans,chemical,2.3
+2_Heptanone,Ketones,fruity,140
+2_methyl_Butanoic_acid,Acids,acidic,1600
+2_methyl_Furan,Furans,chocolate,3741.66
+2_Pentanone,Ketones,ethereal,70000
+23_Butanedione,Ketones,buttery,0.002
+3_methyl_Butanoic_acid,Acids,cheesy,120
+3_methylbutyl_acetate,Esters,fruity,2
+4_Hexen_1_ol_acetate,Esters,fruity,10
+4_methyl_2_Pentanone,Ketones,green,100
+6_methyl_5_Hepten_2_one,Ketones,fatty,50
+a_Terpineol,Terpineols,terpenic,330
+b_Myrcene,Terpenes,spicy,13
+Benzaldehyde,Aldehydes,fruity,350
+Benzyl_acetate,Esters,floral,0.16
+Butanoic_acid,Acids,cheesy,240
+Butyl_acetate,Esters,fruity,66
+Butyl_butanoate,Esters,fruity,100
+Butyl_hexanoate,Esters,fruity,700
+Carbon_disulfide,Sulfur compounds,sulfurous,16
+cis_3_Hexenyl_Butyrate,Esters,green,1
+cis_linalool_oxide,Oxygenated terpenes,floral,320
+D_Limonene,Terpenes,citrus,10
+Decyl_butanoate,Esters,fruity,100
+delta_Decalactone,Lactones,fruity,100
+Dimethyl_disulfide,Sulfur compounds,sulfurous,0.16
+Ethyl_2_methylbutyrate,Esters,fruity,0.1
+Ethyl_acetate,Esters,ethereal,5
+Ethyl_butanoate,Esters,fruity,1
+Ethyl_hexanoate,Esters,fruity,1
+Ethyl_isovalerate,Esters,fruity,0.01
+Ethyl_octanoate,Esters,fruity,0.7
+Ethyl_pentanoate,Esters,fruity,1.5
+Ethyl_propanoate,Esters,fruity,10
+Furan_3_methyl,Furans,caramellic,3741.66
+Furaneol,Furans,caramellic,30
+g_Decalactone,Lactones,fatty,11
+g_Dodecalactone,Lactones,fruity,7
+Heptanal,Aldehydes,green,3
+Hexanal,Aldehydes,green,4.5
+Hexanoic_acid,Acids,fatty,3000
+Hexyl_acetate,Esters,fruity,2
+Hexyl_butanoate,Esters,fruity,250
+Hexyl_hexanoate,Esters,fruity,200
+Isoamyl_butyrate,Esters,fruity,3
+Isobutyl_butyrate,Esters,fruity,1.6
+Isopentyl_hexanoate,Esters,fruity,100
+Isopropyl_acetate,Esters,ethereal,160
+Isopropyl_butanoate,Esters,fruity,50
+Isopropyl_hexanote,Esters,fruity,100
+Linalool,Terpene Alcohols,floral,6
+Mesifuran,Furans,moldy,30
+Methanethiol,Sulfur compounds,sulfurous,2
+Methyl_E_2_butenoate,Esters,fruity,130
+Methyl_2_methylbutyrate,Esters,fruity,0.25
+Methyl_acetate,Esters,ethereal,170
+Methyl_butanoate,Esters,fruity,60
+Methyl_hexanoate,Esters,fruity,70
+Methyl_isovalerate,Esters,fruity,2.2
+Methyl_octanoate,Esters,fruity,200
+Methyl_pentanoate,Esters,fruity,20
+Methyl_thiobutyrate,Sulfur compounds,sulfurous,0.02
+Methylene_chloride,Others,ethereal,1200
+Myrtenyl_acetate,Esters,herbal,100
+Nerolidol,Terpene Alcohols,floral,10
+Nonanal,Aldehydes,aldehydic,1
+Nonyl_acetate,Esters,fruity,8
+Octanoic_acid,Acids,fatty,3000
+Octyl_acetate,Esters,fruity,12
+Octyl_butanoate,Esters,fruity,10
+Octyl_hexanoate,Esters,fruity,100
+Octyl_isovalerate,Esters,fruity,10
+Pentanal,Aldehydes,fermented,12
+Pentyl_acetate,Esters,fruity,7
+Phenethyl_acetate,Esters,floral,250
+Propyl_acetate,Esters,ethereal,180
+Propyl_butanoate,Esters,fruity,18
+Propyl_hexanoate,Esters,fruity,20
+S_Methyl_thioacetate,Sulfur compounds,sulfurous,0.1
+Vinyl_acetate,Esters,ethereal,120
